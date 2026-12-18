@@ -1,6 +1,17 @@
-# SocialPulse AI — Releases
+<div align="center">
 
-Official installer downloads for SocialPulse AI.
+<sub>ADLLMRRC / DESKTOP / RELEASE CENTER</sub>
 
-- Grab the latest build: https://github.com/adllmrrc/SocialPulse-Releases/releases/latest
-- Product site / purchase: https://sanschatexpert.gumroad.com/l/fjrny
+# SocialPulse AI
+
+**Official installer downloads for SocialPulse AI.**
+
+</div>
+
+---
+
+## Download
+
+[**Get the latest release →**](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest)
+
+[Product website](https://sanschatexpert.gumroad.com/l/fjrny)
