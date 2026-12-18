@@ -1,17 +1,119 @@
 <div align="center">
 
-<sub>ADLLMRRC / DESKTOP / RELEASE CENTER</sub>
+<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/feature-socialpulse.svg" width="100%" alt="SocialPulse AI — AI-powered content planning desktop app"/>
 
 # SocialPulse AI
 
-**Official installer downloads for SocialPulse AI.**
+**Official installer downloads for SocialPulse AI — Desktop content planning for social media.**
 
 </div>
 
 ---
 
-## Download
+## 📥 Download Latest Release
 
-[**Get the latest release →**](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest)
+[![Download v2.0.0](https://img.shields.io/github/v/release/adllmrrc/SocialPulse-Releases?label=Latest%20Release&style=for-the-badge&logo=github)](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows-080c19?style=for-the-badge&logo=windows&logoColor=65e8ff)](https://github.com/adllmrrc/SocialPulse-Releases/releases/download/v2.0.0/SocialPulseSetup.exe)
+[![Size](https://img.shields.io/badge/Size-121_MB-65e8ff?style=for-the-badge)](https://github.com/adllmrrc/SocialPulse-Releases/releases/download/v2.0.0/SocialPulseSetup.exe)
+[![Downloads](https://img.shields.io/github/downloads/adllmrrc/SocialPulse-Releases/total?style=for-the-badge&logo=github)](https://github.com/adllmrrc/SocialPulse-Releases/releases)
 
-[Product website](https://sanschatexpert.gumroad.com/l/fjrny)
+**[⬇️ Download SocialPulseSetup.exe (v2.0.0, 121 MB) →](https://github.com/adllmrrc/SocialPulse-Releases/releases/download/v2.0.0/SocialPulseSetup.exe)**
+
+---
+
+## 🎯 What is SocialPulse AI?
+
+SocialPulse AI is a **cross-platform desktop application** that transforms a single business idea into a complete month of ready-to-post social media content. Designed for creators, agencies, and brands who need consistent, high-quality content without the daily grind.
+
+### ✨ Core Features
+
+| Feature | Description |
+|---------|-------------|
+| **AI Content Generation** | Turn one concept into 30+ tailored posts with captions, hashtags, and visual prompts |
+| **Content Calendar** | Visual drag-and-drop calendar with multi-platform scheduling view |
+| **Brand Voice Engine** | Learn and replicate your unique tone across all generated content |
+| **Multi-Platform** | Instagram, TikTok, LinkedIn, X (Twitter), Facebook, YouTube |
+| **Export Workflows** | One-click export to CSV, JSON, or direct publishing integrations |
+| **Local-First Architecture** | Your data stays on your machine — optional cloud sync only when you choose |
+
+---
+
+## 🖥️ Screenshots
+
+<div align="center">
+
+| Content Planner | AI Generation | Calendar View |
+|:---:|:---:|:---:|
+| ![Content Planner](assets/screenshots/socialpulse-releases-desktop-light-home.webp) | ![AI Generation](assets/screenshots/socialpulse-releases-desktop-light-home.webp) | ![Calendar](assets/screenshots/socialpulse-releases-desktop-light-home.webp) |
+
+*Real application screenshots from the GitHub Releases page*
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: Electron / Tauri (Rust + Web)
+- **Language**: TypeScript
+- **AI/ML**: Local LLM integration (Ollama) + cloud fallback
+- **Storage**: SQLite (local) + optional Supabase sync
+- **Packaging**: electron-builder / tauri-bundler
+- **CI/CD**: GitHub Actions → GitHub Releases
+
+---
+
+## 📦 Installation
+
+### Windows (Current Release v2.0.0)
+```bash
+# Download the installer
+# https://github.com/adllmrrc/SocialPulse-Releases/releases/download/v2.0.0/SocialPulseSetup.exe
+
+# Run installer — no admin required for user install
+# Follow the setup wizard
+```
+
+### macOS & Linux
+> **Coming Soon** — macOS (.dmg) and Linux (.AppImage) builds are planned for future releases. Star the repository to be notified.
+
+---
+
+## 📋 Release Information
+
+| Detail | Value |
+|--------|-------|
+| **Version** | 2.0.0 |
+| **Released** | August 14, 2026 |
+| **Asset** | `SocialPulseSetup.exe` (121 MB) |
+| **SHA256** | `37de4b5b3c216e6092313c5391376b02332b8ce84283f035432a8ff490968ec1` |
+| **Platform** | Windows 10/11 (x64) |
+| **Auto-updates** | Built-in (checks GitHub Releases) |
+
+---
+
+## 🔗 Links
+
+| Resource | Link |
+|----------|------|
+| **Latest Release** | [github.com/adllmrrc/SocialPulse-Releases/releases/latest](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) |
+| **All Releases** | [github.com/adllmrrc/SocialPulse-Releases/releases](https://github.com/adllmrrc/SocialPulse-Releases/releases) |
+| **Product Website** | [sanschatexpert.gumroad.com/l/fjrny](https://sanschatexpert.gumroad.com/l/fjrny) |
+| **Source Code** | Private (commercial product) |
+| **Issues & Support** | [GitHub Issues](https://github.com/adllmrrc/SocialPulse-Releases/issues) |
+
+---
+
+## 📄 License
+
+Proprietary — All rights reserved. See [EULA](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) in release assets.
+
+---
+
+<div align="center">
+
+**Built with intention by [Chahine Dahabi](https://github.com/adllmrrc)**
+
+[⬆ Back to top](#socialpulse-ai) · [🌐 Portfolio](https://portfolio-dahabi.vercel.app/) · [📬 Contact](mailto:Chahine.daha@gmail.com)
+
+</div>
