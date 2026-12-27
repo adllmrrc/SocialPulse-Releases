@@ -42,11 +42,15 @@ SocialPulse AI is a **cross-platform desktop application** that transforms a sin
 
 <div align="center">
 
-| Content Planner | AI Generation | Calendar View |
-|:---:|:---:|:---:|
-| ![Content Planner](assets/screenshots/socialpulse-releases-desktop-light-home.webp) | ![AI Generation](assets/screenshots/socialpulse-releases-desktop-light-home.webp) | ![Calendar](assets/screenshots/socialpulse-releases-desktop-light-home.webp) |
+| Content Planner | AI Post Artwork |
+|:---:|:---:|
+| ![Content Planner](assets/screenshots/socialpulse-content-planner.webp) | ![AI generated post artwork](assets/screenshots/socialpulse-post-artwork.webp) |
 
-*Real application screenshots from the GitHub Releases page*
+| Posting Week | Command Palette |
+|:---:|:---:|
+| ![Posting Week](assets/screenshots/socialpulse-posting-week.webp) | ![Command palette](assets/screenshots/socialpulse-command-palette.webp) |
+
+*Real application screenshots of SocialPulse AI on Windows.*
 
 </div>
 
