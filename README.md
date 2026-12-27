@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/feature-socialpulse.svg" width="100%" alt="SocialPulse AI — AI-powered content planning desktop app"/>
+<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/brand/socialpulse.jpg" width="100%" alt="SocialPulse AI — AI-powered content planning desktop app"/>
 
 # SocialPulse AI
 
-**Official installer downloads for SocialPulse AI — Desktop content planning for social media.**
+**Public Windows releases of SocialPulse AI — desktop content planning and AI-assisted creation.**
+
+[Latest Windows release](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) · [Screenshots](#-screenshots) · [Release information](#-release-information)
 
 </div>
 
@@ -23,7 +25,7 @@
 
 ## 🎯 What is SocialPulse AI?
 
-SocialPulse AI is a **cross-platform desktop application** that transforms a single business idea into a complete month of ready-to-post social media content. Designed for creators, agencies, and brands who need consistent, high-quality content without the daily grind.
+SocialPulse AI is a desktop application for planning a month of social media content from a business idea. The public installer currently targets Windows. Designed for creators, agencies, and brands who need consistent, high-quality content without the daily grind.
 
 ### ✨ Core Features
 
@@ -56,7 +58,7 @@ SocialPulse AI is a **cross-platform desktop application** that transforms a sin
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology overview
 
 - **Framework**: Electron / Tauri (Rust + Web)
 - **Language**: TypeScript
@@ -79,7 +81,7 @@ SocialPulse AI is a **cross-platform desktop application** that transforms a sin
 ```
 
 ### macOS & Linux
-> **Coming Soon** — macOS (.dmg) and Linux (.AppImage) builds are planned for future releases. Star the repository to be notified.
+> No macOS or Linux installer is listed in the latest public release. Follow this repository for future availability.
 
 ---
 
@@ -92,7 +94,7 @@ SocialPulse AI is a **cross-platform desktop application** that transforms a sin
 | **Asset** | `SocialPulseSetup.exe` (121 MB) |
 | **SHA256** | `37de4b5b3c216e6092313c5391376b02332b8ce84283f035432a8ff490968ec1` |
 | **Platform** | Windows 10/11 (x64) |
-| **Auto-updates** | Built-in (checks GitHub Releases) |
+| **Auto-updates** | Described by the application documentation |
 
 ---
 
@@ -110,14 +112,14 @@ SocialPulse AI is a **cross-platform desktop application** that transforms a sin
 
 ## 📄 License
 
-Proprietary — All rights reserved. See [EULA](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) in release assets.
+Proprietary — the source code is private. Refer to the product terms supplied with the application; the public repository distributes release assets only.
 
 ---
 
 <div align="center">
 
-**Built with intention by [Chahine Dahabi](https://github.com/adllmrrc)**
+**Built by [Chahine Dahabi](https://github.com/adllmrrc)**
 
-[⬆ Back to top](#socialpulse-ai) · [🌐 Portfolio](https://portfolio-dahabi.vercel.app/) · [📬 Contact](mailto:Chahine.daha@gmail.com)
+[⬆ Back to top](#socialpulse-ai) · [🌐 Portfolio](https://portfolio-dahabi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/)
 
 </div>
